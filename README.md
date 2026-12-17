@@ -9,3 +9,4 @@ I'm Ahmed. I build web products end to end, and the platforms they run on. I hav
 **Find me**
 
 - Writing and services: [ahm3dhisham.com](https://ahm3dhisham.com)
+- Sponsor my open source work: [github.com/sponsors/amarelo-performativo](https://github.com/sponsors/amarelo-performativo)
